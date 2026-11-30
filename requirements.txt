@@ -1,0 +1,6 @@
+streamlit
+rdkit
+pandas
+plotly
+py3Dmol
+requests
