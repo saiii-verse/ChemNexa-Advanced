@@ -1,27 +1,25 @@
-# 🧬 ChemNexa
+# CHEMNEXA
 
 ### Explore Molecules. Discover Chemistry.
 
-ChemNexa is an interactive cheminformatics
-platform for molecular exploration and analysis.
+An animated interactive platform for exploring
+molecules, drug compounds and chemical structures.
 
 ## Features
 
 - 100+ Molecule Library
 - Drug Molecule Explorer
-- 2D Molecular Visualization
-- Interactive 3D Structures
-- Molecular Property Calculations
-- SMILES Validation
+- 2D Structure Visualization
+- Interactive 3D Viewer
+- Molecular Properties
+- SMILES Explorer
 - Molecular Comparison
 - Graphical Analysis
 
-## Purpose
+## Technologies
 
-An educational computational chemistry
-platform for exploring molecular structures
-and chemical properties.
+Python | Streamlit | RDKit | Plotly | PubChem
 
-## Application
+## Project
 
 ChemNexa – Molecular Explorer
